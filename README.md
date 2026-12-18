@@ -89,8 +89,8 @@ const aditya = {
 
 <h3>Languages</h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,ts,python,cpp&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,ts,python,cpp&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Cpython%2Ccpp&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Cpython%2Ccpp&theme=light" />
   <img src="https://skillicons.dev/icons?i=js,ts,python,cpp&theme=dark" alt="Languages" />
 </picture>
 
@@ -98,8 +98,8 @@ const aditya = {
 
 <h3>Frontend &amp; Mobile</h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,redux,vite,tailwindcss,html,css,flutter,figma&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,redux,vite,tailwindcss,html,css,flutter,figma&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Credux%2Cvite%2Ctailwindcss%2Chtml%2Ccss%2Cflutter%2Cfigma&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Credux%2Cvite%2Ctailwindcss%2Chtml%2Ccss%2Cflutter%2Cfigma&theme=light" />
   <img src="https://skillicons.dev/icons?i=react,nextjs,redux,vite,tailwindcss,html,css,flutter,figma&theme=dark" alt="Frontend & Mobile" />
 </picture>
 
@@ -107,8 +107,8 @@ const aditya = {
 
 <h3>Backend &amp; Databases</h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,mysql,redis,supabase,firebase&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,mysql,redis,supabase,firebase&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cfastapi%2Cpostgres%2Cmongodb%2Cmysql%2Credis%2Csupabase%2Cfirebase&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cfastapi%2Cpostgres%2Cmongodb%2Cmysql%2Credis%2Csupabase%2Cfirebase&theme=light" />
   <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,mysql,redis,supabase,firebase&theme=dark" alt="Backend & Databases" />
 </picture>
 
@@ -116,8 +116,8 @@ const aditya = {
 
 <h3>DevOps, Cloud &amp; Tools</h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,githubactions,aws,linux,nginx,git,github,postman,vercel,netlify&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,githubactions,aws,linux,nginx,git,github,postman,vercel,netlify&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cgithubactions%2Caws%2Clinux%2Cnginx%2Cgit%2Cgithub%2Cpostman%2Cvercel%2Cnetlify&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker%2Cgithubactions%2Caws%2Clinux%2Cnginx%2Cgit%2Cgithub%2Cpostman%2Cvercel%2Cnetlify&theme=light" />
   <img src="https://skillicons.dev/icons?i=docker,githubactions,aws,linux,nginx,git,github,postman,vercel,netlify&theme=dark" alt="DevOps, Cloud & Tools" />
 </picture>
 
