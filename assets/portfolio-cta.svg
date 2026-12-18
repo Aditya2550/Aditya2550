@@ -1,48 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="56" viewBox="0 0 320 56" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="84" viewBox="0 0 380 84" fill="none">
   <defs>
-    <linearGradient id="borderGrad" x1="0" y1="0" x2="320" y2="56" gradientUnits="userSpaceOnUse">
+    <linearGradient id="pillBg" x1="0" y1="0" x2="372" y2="76" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#8B5CF6"/>
-      <stop offset="50%" stop-color="#6366F1"/>
-      <stop offset="100%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
     </linearGradient>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="320" y2="56" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1E1B4B"/>
-      <stop offset="100%" stop-color="#0F172A"/>
+    <linearGradient id="cyanTag" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
     </linearGradient>
-    <filter id="glow" x="-10%" y="-20%" width="120%" height="140%">
-      <feGaussianBlur stdDeviation="2.5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
   </defs>
 
-  <!-- Outer pill with dual-color gradient border -->
-  <rect x="2" y="2" width="316" height="52" rx="14" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="2"/>
+  <!-- Playful chunky neo-brutalist offset shadow -->
+  <rect x="8" y="8" width="366" height="70" rx="22" fill="#38BDF8"/>
 
-  <!-- Subtle top highlight -->
-  <rect x="16" y="3" width="288" height="1" rx="0.5" fill="url(#borderGrad)" opacity="0.45"/>
+  <!-- Main chunky rounded pill card -->
+  <rect x="2" y="2" width="366" height="70" rx="22" fill="url(#pillBg)" stroke="#0D1117" stroke-width="3"/>
 
-  <!-- Globe / Sparkle Icon -->
-  <g transform="translate(26, 17)" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
-    <circle cx="11" cy="11" r="9"/>
-    <ellipse cx="11" cy="11" rx="4" ry="9"/>
-    <line x1="2" y1="11" x2="20" y2="11"/>
+  <!-- Decorative subtle sparkle top-left -->
+  <path d="M26 18L28 23L33 25L28 27L26 32L24 27L19 25L24 23Z" fill="#FDE047"/>
+
+  <!-- "EXPLORE MY" small playful pill tag -->
+  <rect x="42" y="13" width="90" height="17" rx="8.5" fill="#0F172A"/>
+  <text x="87" y="24.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="800" fill="#38BDF8" letter-spacing="1.2">
+    EXPLORE MY
+  </text>
+
+  <!-- Chunky "PORTFOLIO." block with selection bounding-box & corner handles (Image 3 vibe) -->
+  <g transform="translate(42, 34) rotate(-1.5)">
+    <rect x="0" y="0" width="166" height="28" rx="4" fill="#0F172A" stroke="#F8FAFC" stroke-width="1.5"/>
+    <!-- 4 corner selection handles -->
+    <rect x="-3" y="-3" width="6" height="6" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.2"/>
+    <rect x="163" y="-3" width="6" height="6" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.2"/>
+    <rect x="-3" y="25" width="6" height="6" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.2"/>
+    <rect x="163" y="25" width="6" height="6" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.2"/>
+
+    <text x="83" y="20.5" text-anchor="middle" font-family="'Segoe UI Black', 'Arial Black', Impact, sans-serif" font-size="19" font-weight="900" fill="#FFFFFF" letter-spacing="1.5">
+      PORTFOLIO.
+    </text>
   </g>
 
-  <!-- Main Label -->
-  <text x="60" y="27" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC" letter-spacing="0.3">
-    Explore My Portfolio
-  </text>
+  <!-- Right side: Domain + Chunky Action Arrow Pill -->
+  <g transform="translate(222, 16)">
+    <rect x="0" y="0" width="130" height="42" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-width="2"/>
+    <text x="14" y="18" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="700" fill="#E2E8F0">
+      adityavalsangkar
+    </text>
+    <text x="14" y="32" font-family="'Fira Code', Consolas, monospace" font-size="10.5" font-weight="700" fill="#38BDF8">
+      .me
+    </text>
 
-  <!-- Sub-label -->
-  <text x="60" y="42" font-family="'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" fill="#A78BFA">
-    adityavalsangkar.me
-  </text>
-
-  <!-- Right Arrow Pill -->
-  <rect x="268" y="14" width="32" height="28" rx="8" fill="url(#borderGrad)" opacity="0.2"/>
-  <path d="M279 28H289M289 28L284.5 23.5M289 28L284.5 32.5" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+    <!-- Round cyan arrow button -->
+    <circle cx="107" cy="24" r="12" fill="url(#cyanTag)"/>
+    <path d="M102 24H112M112 24L108 20M112 24L108 28" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
 </svg>
-
