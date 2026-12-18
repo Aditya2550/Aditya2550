@@ -24,7 +24,14 @@ jobs:
             const fs = require('fs');
             const issue = context.payload.issue;
             const author = issue.user.login;
-            const body = issue.body ? issue.body.replace(/\r?\n|\r/g, ' ').trim() : 'Signed the guestbook!';
+            const MAX_ENTRIES = 8;
+
+            // Support both GitHub Issue Forms ("### Message\n\n...") and plain issues
+            let rawBody = issue.body || '';
+            rawBody = rawBody.replace(/^###\s*Message\s*/i, '').trim();
+            const body = rawBody
+              ? rawBody.replace(/\r?\n|\r/g, ' ').replace(/\|/g, '\\|').trim()
+              : 'Signed the guestbook!';
             const date = new Date().toISOString().split('T')[0];
 
             let readme = fs.readFileSync('README.md', 'utf8');
@@ -36,21 +43,26 @@ jobs:
               return;
             }
 
-            const newEntry = `| <a href="https://github.com/${author}"><img src="https://github.com/${author}.png?size=40" width="40" style="border-radius:50%"/></a> | **[@${author}](https://github.com/${author})** <br/> ${body} | *${date}* |`;
+            const newEntry = `| <a href="https://github.com/${author}"><img src="https://github.com/${author}.png?size=40" width="40" /></a> | **[@${author}](https://github.com/${author})** <br/> ${body} | *${date}* |`;
 
             const sectionRegex = new RegExp(`${startTag}[\\s\\S]*?${endTag}`);
             const currentBlock = readme.match(sectionRegex)[0];
 
-            let tableContent = '';
-            if (!currentBlock.includes('| User | Message | Date |')) {
-              tableContent = `\n\n| User | Message | Date |\n| :---: | :--- | :---: |\n${newEntry}\n`;
-            } else {
-              // Add new entry right under the table header
+            let entries = [];
+            if (currentBlock.includes('| User | Message | Date |')) {
               const lines = currentBlock.split('\n');
-              const headerIndex = lines.findIndex(l => l.includes('| :---: |'));
-              lines.splice(headerIndex + 1, 0, newEntry);
-              tableContent = '\n\n' + lines.filter(l => !l.includes(startTag) && !l.includes(endTag)).join('\n').trim() + '\n';
+              const sepIndex = lines.findIndex(l => l.includes('| :---: |'));
+              if (sepIndex !== -1) {
+                entries = lines
+                  .slice(sepIndex + 1)
+                  .map(l => l.trim())
+                  .filter(l => l.startsWith('|') && !l.includes(endTag));
+              }
             }
+
+            // Prepend new entry and cap to latest MAX_ENTRIES
+            entries = [newEntry, ...entries].slice(0, MAX_ENTRIES);
+            const tableContent = `\n\n| User | Message | Date |\n| :---: | :--- | :---: |\n${entries.join('\n')}\n`;
 
             readme = readme.replace(sectionRegex, `${startTag}${tableContent}${endTag}`);
             fs.writeFileSync('README.md', readme);

@@ -1,0 +1,17 @@
+name: Guestbook Entry
+description: Leave a note on Aditya's GitHub profile README
+title: "Guestbook Entry"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for stopping by! Write your note below and submit the issue — a GitHub Action will automatically add it to my profile README.
+  - type: textarea
+    id: message
+    attributes:
+      label: Message
+      description: Keep it short and friendly!
+      placeholder: Hey Aditya! Loved your projects...
+    validations:
+      required: true
+
