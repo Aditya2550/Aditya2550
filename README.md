@@ -2,7 +2,7 @@
 
 <!-- Animated Header -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Hello%2C+Aditya+here!;Software+Developer;Full+Stack%2C+DevOps+and+AI+Agents" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=A78BFA&center=true&vCenter=true&width=580&lines=Hi%2C+I'm+Aditya+Valsangkar;Full+Stack+Developer+%C2%B7+Web+%26+Mobile;Shipping+Scalable+Systems+%26+AI+Agents" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -25,6 +25,11 @@
 <!-- Social Handles + Profile Views -->
 <table>
   <tr>
+    <td align="center">
+      <a href="https://www.adityavalsangkar.me/Aditya_Valsangkar_Resume.pdf">
+        <img src="https://img.shields.io/badge/Resume-0EA5E9?style=for-the-badge&logo=googledocs&logoColor=white" height="28" alt="Resume" />
+      </a>
+    </td>
     <td align="center">
       <a href="mailto:aditya.valsangkar.work@gmail.com">
         <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Gmail" />
@@ -284,6 +289,11 @@ Let's connect and build something cool together.
 
 <table>
   <tr>
+    <td align="center">
+      <a href="https://www.adityavalsangkar.me/Aditya_Valsangkar_Resume.pdf">
+        <img src="https://img.shields.io/badge/Resume-0EA5E9?style=for-the-badge&logo=googledocs&logoColor=white" height="28" alt="Resume" />
+      </a>
+    </td>
     <td align="center">
       <a href="mailto:aditya.valsangkar.work@gmail.com">
         <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Gmail" />
