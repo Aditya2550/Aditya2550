@@ -15,25 +15,31 @@
 
 <br/><br/>
 
-<!-- Primary CTA -->
-<p align="center">
-  <a href="https://www.adityavalsangkar.me/">
-    <img src="https://img.shields.io/badge/_Explore_My_Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=161B22" alt="Portfolio" height="30" />
-  </a>
-</p>
+<!-- Primary CTA: Custom Dual-Color Portfolio Card -->
+<a href="https://www.adityavalsangkar.me/">
+  <img src="./assets/portfolio-cta.svg" alt="Explore My Portfolio — adityavalsangkar.me" width="320" />
+</a>
 
-<!-- Social Handles + Profile Views (Borderless) -->
-<p align="center">
-  <a href="mailto:aditya.valsangkar.work@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Gmail" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/aditya-valsangkar-303b14314/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=Aditya2550&style=for-the-badge&color=8B5CF6&labelColor=161B22&label=VISITORS" height="28" alt="Profile Views" />
-</p>
+<br/><br/>
+
+<!-- Social Handles + Profile Views -->
+<table>
+  <tr>
+    <td align="center">
+      <a href="mailto:aditya.valsangkar.work@gmail.com">
+        <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Gmail" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://www.linkedin.com/in/aditya-valsangkar-303b14314/">
+        <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" />
+      </a>
+    </td>
+    <td align="center">
+      <img src="https://komarev.com/ghpvc/?username=Aditya2550&style=for-the-badge&color=8B5CF6&labelColor=161B22&label=VISITORS" height="28" alt="Profile Views" />
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -50,11 +56,14 @@
 
 ## Experience & Leadership
 
-- **Full Stack Intern** @ **AlgoAnalytics**  
-  *Building full-stack features, scalable backend workflows, and modern web & mobile applications.*
+- **Full Stack Developer Intern** @ **AlgoAnalytics** *(Jul 2026 – Oct 2026)*  
+  *Built **AlgoFabric** (fintech web & mobile platform) with React, React Native (Expo), Node.js & AWS S3 — cut Profile load time by ~50–55%, shipped on-device PDF performance reports, redesigned V2 web UI, and resolved critical security issues.*
 
-- **Technical Vice President** @ **MARS (Management of Avishkar, Research and Startup) Club**  
-  *Leading core technical initiatives, guiding developer teams, and organizing technical hackathons.*
+- **AI-ML Virtual Intern** @ **Google for Developers (AICTE-EduSkills)** *(Oct 2025 – Dec 2025)*  
+  *Completed 10-week AI-ML internship; earned **Grade O (Outstanding, 90–100 percentile)**.*
+
+- **Technical Vice President** @ **MARS (Management of Avishkar, Research and Startup) Club** *(2026 – Present)*  
+  *Led 5+ technical projects across web & AI, coordinated 10+ developers, and organized 3+ workshops for 100+ students.*
 
 ---
 
@@ -76,55 +85,56 @@ const aditya = {
 
 ## Tech Stack
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-**Languages & Frontend**
-<br/><br/>
+<sub>**Languages**</sub><br/>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp,python,js,ts,react,nextjs,vite,tailwindcss,flutter,figma&perline=5&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cpp,python,js,ts,react,nextjs,vite,tailwindcss,flutter,figma&perline=5&theme=light" />
-  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts,react,nextjs,vite,tailwindcss,flutter,figma&perline=5&theme=dark" alt="Languages & Frontend" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,ts,python,cpp&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,ts,python,cpp&theme=light" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp&theme=dark" alt="Languages" />
 </picture>
 
-</td>
-<td width="50%" valign="top">
-
-**Backend & Databases**
 <br/><br/>
+
+<sub>**Frontend & Mobile**</sub><br/>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,mysql,redis,supabase,firebase&perline=5&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,mysql,redis,supabase,firebase&perline=5&theme=light" />
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,mysql,redis,supabase,firebase&perline=5&theme=dark" alt="Backend & Databases" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,redux,vite,tailwindcss,html,css,flutter,figma&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,redux,vite,tailwindcss,html,css,flutter,figma&theme=light" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,vite,tailwindcss,html,css,flutter,figma&theme=dark" alt="Frontend & Mobile" />
 </picture>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**DevOps & Tools**
 <br/><br/>
+
+<sub>**Backend & Databases**</sub><br/>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,githubactions,aws,linux,nginx,git,github,postman,vercel,netlify&perline=5&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,githubactions,aws,linux,nginx,git,github,postman,vercel,netlify&perline=5&theme=light" />
-  <img src="https://skillicons.dev/icons?i=docker,githubactions,aws,linux,nginx,git,github,postman,vercel,netlify&perline=5&theme=dark" alt="DevOps & Tools" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,mysql,redis,supabase,firebase&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,mysql,redis,supabase,firebase&theme=light" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,mysql,redis,supabase,firebase&theme=dark" alt="Backend & Databases" />
 </picture>
 
-</td>
-<td width="50%" valign="top">
-
-**AI & Agents**
 <br/><br/>
-<img src="https://img.shields.io/badge/MCP_Servers-8B5CF6?style=for-the-badge&logoColor=white" height="28" alt="MCP Servers" />
-<img src="https://img.shields.io/badge/AI_Agents-6366F1?style=for-the-badge&logoColor=white" height="28" alt="AI Agents" />
-<img src="https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" height="28" alt="Gemini AI" />
-<img src="https://img.shields.io/badge/OpenAI-161B22?style=for-the-badge&logo=openai&logoColor=white" height="28" alt="OpenAI" />
 
-</td>
-</tr>
-</table>
+<sub>**DevOps, Cloud & Tools**</sub><br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,githubactions,aws,linux,nginx,git,github,postman,vercel,netlify&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,githubactions,aws,linux,nginx,git,github,postman,vercel,netlify&theme=light" />
+  <img src="https://skillicons.dev/icons?i=docker,githubactions,aws,linux,nginx,git,github,postman,vercel,netlify&theme=dark" alt="DevOps, Cloud & Tools" />
+</picture>
+
+<br/><br/>
+
+<sub>**AI, Realtime & Ecosystem**</sub><br/>
+<img src="https://img.shields.io/badge/Expo-161B22?style=for-the-badge&logo=expo&logoColor=white" height="28" alt="Expo" />
+&nbsp;
+<img src="https://img.shields.io/badge/Socket.io-161B22?style=for-the-badge&logo=socketdotio&logoColor=38BDF8" height="28" alt="Socket.io" />
+&nbsp;
+<img src="https://img.shields.io/badge/Railway-161B22?style=for-the-badge&logo=railway&logoColor=A78BFA" height="28" alt="Railway" />
+&nbsp;
+<img src="https://img.shields.io/badge/Gemini_AI-161B22?style=for-the-badge&logo=googlegemini&logoColor=38BDF8" height="28" alt="Gemini AI" />
+&nbsp;
+<img src="https://img.shields.io/badge/OpenAI-161B22?style=for-the-badge&logo=openai&logoColor=A78BFA" height="28" alt="OpenAI" />
+
+</div>
 
 ---
 
@@ -137,10 +147,10 @@ const aditya = {
 **[Ocean Hazard Prevention Platform](https://github.com/Aditya2550/marine-risk-intelligence)** · [Live](https://marine-risk-intelligence.vercel.app)
 <br/><sub>SIH 2025 — AI coastal hazard monitoring</sub>
 
-- Twitter API sentiment analysis
+- Twitter (X) API sentiment & hazard pipeline
 - Gemini LLM: 500+ hazards categorized
-- 20% fewer false positives
-- Live geospatial dashboards
+- 20% fewer false-positive alerts
+- Live geospatial dashboards & maps
 
 `React` `TypeScript` `Leaflet` `Gemini AI` `Twitter API`
 
@@ -148,14 +158,14 @@ const aditya = {
 <td width="50%" valign="top">
 
 **[FlowClaim](https://github.com/Aditya2550/FlowClaim)**
-<br/><sub>Odoo Hackathon 2026 — Reimbursement management platform</sub>
+<br/><sub>Expense reimbursement & approval platform</sub>
 
-- Multi-level dynamic approval engine
-- JWT auth with `jti`-based revocation
-- Real-time updates via Socket.io
-- Zod validation, Redis session store
+- Configurable sequential, percentage & hybrid approvals
+- 6-role RBAC + JWT with Redis session revocation
+- Real-time notifications via Socket.io
+- Live analytics dashboard (Recharts + PostgreSQL)
 
-`React` `Vite` `Node.js` `Express` `PostgreSQL` `Socket.io` `Zod` `Upstash Redis`
+`React` `Vite` `Node.js` `Express` `PostgreSQL` `Socket.io` `Upstash Redis`
 
 </td>
 </tr>
@@ -177,9 +187,9 @@ const aditya = {
 **MediMate**
 <br/><sub>eYIC 2024–25 — Smart medicine dispenser app</sub>
 
-- Real-time tracking + alarms
-- ESP32 hardware via WiFi
-- Postman-tested REST APIs
+- Real-time tracking, notifications & snooze alarms
+- ESP32 hardware control via WiFi
+- Postman-validated REST APIs
 
 `Flutter` `Dart` `Firebase` `Postman`
 
@@ -191,9 +201,9 @@ const aditya = {
 **[Supabase MCP Server](https://github.com/Aditya2550/Supabase-MCP)**
 <br/><sub>Dec 2025–Jan 2026 — Natural language database interface</sub>
 
-- MCP architecture
-- GPT-4-mini prompt-to-SQL
-- CSV ingestion + dynamic updates
+- MCP architecture for DB operations
+- GPT-4-mini prompt-to-SQL synthesis
+- CSV ingestion + dynamic record updates
 
 `Python` `Supabase` `GPT-4-mini` `MCP`
 
@@ -201,13 +211,14 @@ const aditya = {
 <td width="50%" valign="top">
 
 **Wishlyst**
-<br/><sub>AI shopping assistant + wishlist platform</sub>
+<br/><sub>AI universal shopping assistant + wishlist platform</sub>
 
-- Vector/image similarity search
-- WhatsApp bot integration
-- Swipe-style matching
+- Multi-channel: Web, Chrome Extension & WhatsApp Bot
+- Visual similarity search (CLIP + pgvector cosine)
+- TLS-impersonated scraping (`curl_cffi`) + NL-to-SQL
+- JWT refresh token rotation & family revocation
 
-`React` `FastAPI` `PostgreSQL` `Redis`
+`React` `FastAPI` `PostgreSQL` `pgvector` `Redis`
 
 </td>
 </tr>
@@ -271,15 +282,20 @@ const aditya = {
 
 Let's connect and build something cool together.
 
-<p align="center">
-  <a href="mailto:aditya.valsangkar.work@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Gmail" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/aditya-valsangkar-303b14314/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td align="center">
+      <a href="mailto:aditya.valsangkar.work@gmail.com">
+        <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Gmail" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://www.linkedin.com/in/aditya-valsangkar-303b14314/">
+        <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 © Aditya Valsangkar
 
