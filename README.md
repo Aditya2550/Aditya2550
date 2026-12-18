@@ -17,7 +17,7 @@
 
 <!-- Primary CTA: Custom Dual-Color Portfolio Card -->
 <a href="https://www.adityavalsangkar.me/">
-  <img src="./assets/portfolio-cta.svg" alt="Explore My Portfolio — adityavalsangkar.me" width="320" />
+  <img src="./assets/portfolio-cta.svg" alt="Explore My Portfolio — adityavalsangkar.me" width="380" />
 </a>
 
 <br/><br/>
@@ -87,43 +87,43 @@ const aditya = {
 
 <div align="center">
 
-<sub>**Languages**</sub><br/>
+<h3>Languages</h3>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,ts,python,cpp&theme=dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,ts,python,cpp&theme=light" />
   <img src="https://skillicons.dev/icons?i=js,ts,python,cpp&theme=dark" alt="Languages" />
 </picture>
 
-<br/><br/>
+<br/>
 
-<sub>**Frontend & Mobile**</sub><br/>
+<h3>Frontend &amp; Mobile</h3>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,redux,vite,tailwindcss,html,css,flutter,figma&theme=dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,redux,vite,tailwindcss,html,css,flutter,figma&theme=light" />
   <img src="https://skillicons.dev/icons?i=react,nextjs,redux,vite,tailwindcss,html,css,flutter,figma&theme=dark" alt="Frontend & Mobile" />
 </picture>
 
-<br/><br/>
+<br/>
 
-<sub>**Backend & Databases**</sub><br/>
+<h3>Backend &amp; Databases</h3>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,mysql,redis,supabase,firebase&theme=dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,mysql,redis,supabase,firebase&theme=light" />
   <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,mysql,redis,supabase,firebase&theme=dark" alt="Backend & Databases" />
 </picture>
 
-<br/><br/>
+<br/>
 
-<sub>**DevOps, Cloud & Tools**</sub><br/>
+<h3>DevOps, Cloud &amp; Tools</h3>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,githubactions,aws,linux,nginx,git,github,postman,vercel,netlify&theme=dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,githubactions,aws,linux,nginx,git,github,postman,vercel,netlify&theme=light" />
   <img src="https://skillicons.dev/icons?i=docker,githubactions,aws,linux,nginx,git,github,postman,vercel,netlify&theme=dark" alt="DevOps, Cloud & Tools" />
 </picture>
 
-<br/><br/>
+<br/>
 
-<sub>**AI, Realtime & Ecosystem**</sub><br/>
+<h3>AI, Realtime &amp; Ecosystem</h3>
 <img src="https://img.shields.io/badge/Expo-161B22?style=for-the-badge&logo=expo&logoColor=white" height="28" alt="Expo" />
 &nbsp;
 <img src="https://img.shields.io/badge/Socket.io-161B22?style=for-the-badge&logo=socketdotio&logoColor=38BDF8" height="28" alt="Socket.io" />
