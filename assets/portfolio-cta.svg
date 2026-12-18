@@ -1,54 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="380" height="72" viewBox="0 0 380 72" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="88" viewBox="0 0 440 88" fill="none">
   <defs>
-    <linearGradient id="accentGrad" x1="0" y1="0" x2="380" y2="72" gradientUnits="userSpaceOnUse">
+    <!-- Dual-color brand gradient -->
+    <linearGradient id="brandGrad" x1="0" y1="0" x2="440" y2="88" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#A78BFA"/>
       <stop offset="50%" stop-color="#8B5CF6"/>
       <stop offset="100%" stop-color="#38BDF8"/>
     </linearGradient>
-    <linearGradient id="surfaceGrad" x1="0" y1="0" x2="380" y2="72" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#161B22"/>
+
+    <!-- Card dark surface -->
+    <linearGradient id="cardBg" x1="0" y1="0" x2="440" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#131722"/>
       <stop offset="100%" stop-color="#0D1117"/>
     </linearGradient>
-    <linearGradient id="pillFill" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.18"/>
-    </linearGradient>
+
+    <!-- Ambient mesh glows -->
+    <radialGradient id="violetGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(80 44) scale(130 65)">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(365 44) scale(120 65)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle designer dot-grid pattern -->
+    <pattern id="dotGrid" x="0" y="0" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#94A3B8" opacity="0.16"/>
+    </pattern>
+
+    <!-- Clip path for inner layers -->
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="436" height="84" rx="18"/>
+    </clipPath>
   </defs>
 
-  <!-- Sleek dark card matching GitHub's dark surface with dual-color border -->
-  <rect x="1.5" y="1.5" width="377" height="69" rx="16" fill="url(#surfaceGrad)" stroke="url(#accentGrad)" stroke-width="1.5"/>
+  <!-- Main Card Base + Inner Ambient Lighting + Dot Grid -->
+  <g clip-path="url(#cardClip)">
+    <rect x="2" y="2" width="436" height="84" rx="18" fill="url(#cardBg)"/>
+    <rect x="2" y="2" width="436" height="84" fill="url(#dotGrid)"/>
+    <rect x="2" y="2" width="436" height="84" fill="url(#violetGlow)"/>
+    <rect x="2" y="2" width="436" height="84" fill="url(#cyanGlow)"/>
+    <!-- Top specular glass edge -->
+    <rect x="24" y="2" width="392" height="1.5" fill="url(#brandGrad)" opacity="0.55"/>
+  </g>
 
-  <!-- Subtle top inner highlight -->
-  <rect x="20" y="2.5" width="340" height="1" rx="0.5" fill="url(#accentGrad)" opacity="0.35"/>
+  <!-- Outer Gradient Border -->
+  <rect x="2" y="2" width="436" height="84" rx="18" stroke="url(#brandGrad)" stroke-width="1.6"/>
 
-  <!-- Left: Playful designer bounding-box "PORTFOLIO." blended into dark neon theme -->
-  <g transform="translate(22, 16)">
-    <!-- Subtle bounding box with 4 neon corner handles -->
-    <rect x="0" y="0" width="164" height="40" rx="6" fill="url(#pillFill)" stroke="#A78BFA" stroke-width="1.2" stroke-dasharray="3 2"/>
-    <rect x="-2.5" y="-2.5" width="5" height="5" rx="1" fill="#38BDF8"/>
-    <rect x="161.5" y="-2.5" width="5" height="5" rx="1" fill="#38BDF8"/>
-    <rect x="-2.5" y="37.5" width="5" height="5" rx="1" fill="#A78BFA"/>
-    <rect x="161.5" y="37.5" width="5" height="5" rx="1" fill="#A78BFA"/>
+  <!-- Left: Designer Canvas Block with Corner Crop/Selection Handles -->
+  <g transform="translate(24, 15)">
+    <!-- Subtle framed selection area -->
+    <rect x="0" y="0" width="222" height="58" rx="10" fill="#0D1117" fill-opacity="0.55" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 3"/>
+    <!-- 4 crisp corner handles -->
+    <rect x="-3" y="-3" width="6" height="6" rx="1.5" fill="#A78BFA" stroke="#0D1117" stroke-width="1.2"/>
+    <rect x="219" y="-3" width="6" height="6" rx="1.5" fill="#38BDF8" stroke="#0D1117" stroke-width="1.2"/>
+    <rect x="-3" y="55" width="6" height="6" rx="1.5" fill="#A78BFA" stroke="#0D1117" stroke-width="1.2"/>
+    <rect x="219" y="55" width="6" height="6" rx="1.5" fill="#38BDF8" stroke="#0D1117" stroke-width="1.2"/>
 
-    <text x="12" y="14" font-family="'Fira Code', Consolas, monospace" font-size="8.5" font-weight="600" fill="#38BDF8" letter-spacing="1.4">
-      EXPLORE MY
+    <!-- Micro status eyebrow -->
+    <circle cx="15" cy="14" r="3" fill="#38BDF8"/>
+    <text x="24" y="17.5" font-family="'Fira Code', Consolas, monospace" font-size="9" font-weight="600" fill="#94A3B8" letter-spacing="1.5">
+      EXPLORE MY WORK
     </text>
-    <text x="12" y="32" font-family="'Segoe UI Black', 'Arial Black', -apple-system, sans-serif" font-size="18" font-weight="900" fill="#F8FAFC" letter-spacing="1.2">
-      PORTFOLIO.
+
+    <!-- Bold expressive headline -->
+    <text x="12" y="42" font-family="'Segoe UI Black', 'Arial Black', -apple-system, sans-serif" font-size="22" font-weight="900" fill="#F8FAFC" letter-spacing="1.4">
+      PORTFOLIO<tspan fill="#38BDF8">.</tspan>
+    </text>
+
+    <!-- Subtle monospace domain -->
+    <text x="13" y="53" font-family="'Fira Code', Consolas, monospace" font-size="9.5" fill="#A78BFA" opacity="0.9">
+      adityavalsangkar.me
     </text>
   </g>
 
-  <!-- Right: Clean domain + glowing cyan/violet action pill -->
-  <g transform="translate(202, 17)">
-    <text x="0" y="15" font-family="'Fira Code', Consolas, monospace" font-size="11" font-weight="600" fill="#E2E8F0">
-      adityavalsangkar
-    </text>
-    <text x="0" y="30" font-family="'Fira Code', Consolas, monospace" font-size="11" font-weight="600" fill="#A78BFA">
-      .me
+  <!-- Right: High-Contrast Glossy Gradient CTA Pill + Pointer Cursor -->
+  <g transform="translate(274, 24)">
+    <!-- Soft outer glow behind button -->
+    <rect x="-2" y="-2" width="142" height="44" rx="14" fill="url(#brandGrad)" opacity="0.22"/>
+    <!-- Main pill button -->
+    <rect x="0" y="0" width="138" height="40" rx="12" fill="url(#brandGrad)"/>
+    <!-- Subtle inner top sheen -->
+    <rect x="8" y="2" width="122" height="1.2" rx="0.6" fill="#FFFFFF" opacity="0.35"/>
+
+    <text x="22" y="25" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="800" fill="#0D1117" letter-spacing="0.8">
+      VISIT SITE
     </text>
 
-    <!-- Action arrow pill -->
-    <rect x="124" y="4" width="34" height="30" rx="10" fill="url(#accentGrad)"/>
-    <path d="M135 19H147M147 19L142.5 14.5M147 19L142.5 23.5" stroke="#0D1117" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Crisp diagonal launch arrow -->
+    <path d="M108 25L118 15M118 15H110M118 15V23" stroke="#0D1117" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Playful designer pointer cursor overlapping bottom-right of button -->
+  <g transform="translate(398, 54)">
+    <path d="M0 0L14 6L8.2 8.2L6 14L0 0Z" fill="#F8FAFC" stroke="#0D1117" stroke-width="1.6" stroke-linejoin="round"/>
   </g>
 </svg>

@@ -17,7 +17,7 @@
 
 <!-- Primary CTA: Custom Dual-Color Portfolio Card -->
 <a href="https://www.adityavalsangkar.me/">
-  <img src="./assets/portfolio-cta.svg" alt="Explore My Portfolio — adityavalsangkar.me" width="380" />
+  <img src="./assets/portfolio-cta.svg" alt="Explore My Portfolio — adityavalsangkar.me" width="420" />
 </a>
 
 <br/><br/>
